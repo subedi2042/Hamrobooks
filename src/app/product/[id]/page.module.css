@@ -1,0 +1,142 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+}
+
+@media (min-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.imageWrapper {
+    position: relative;
+    background-color: #f3f4f6;
+    border-radius: var(--radius);
+    overflow: hidden;
+    height: 500px;
+    border: 1px solid var(--border);
+}
+
+.image {
+    object-fit: contain;
+    padding: 2rem;
+}
+
+.noImage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+}
+
+.category {
+    color: var(--primary);
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.author {
+    font-size: 1.25rem;
+    color: var(--muted);
+    margin-bottom: 2rem;
+}
+
+.priceBlock {
+    background: var(--surface-secondary);
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    margin-bottom: 2rem;
+    border: 1px solid var(--border);
+}
+
+.price {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--foreground);
+    margin-bottom: 0.5rem;
+}
+
+.stock {
+    color: #10b981;
+    /* Green */
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+
+.stock.low {
+    color: #f59e0b;
+    /* Amber */
+}
+
+.stock.out {
+    color: #ef4444;
+    /* Red */
+}
+
+.actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.addToCart {
+    flex: 1;
+    padding: 1rem;
+    font-size: 1.1rem;
+}
+
+.addToCart:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.description {
+    margin-top: 2rem;
+}
+
+.descriptionTitle {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.descriptionContent {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+/* HTML content styling within description */
+.descriptionContent p {
+    margin-bottom: 1rem;
+}
+
+.footer {
+    background: var(--foreground);
+    color: var(--background);
+    padding: 3rem 0;
+    margin-top: auto;
+}

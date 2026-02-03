@@ -1,0 +1,234 @@
+.checkoutMain {
+    max-width: 800px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+    color: var(--foreground);
+    font-family: inherit;
+}
+
+.grid {
+    display: flex;
+    flex-direction: column;
+    gap: 3.5rem;
+}
+
+.billingTitle {
+    font-size: 2.25rem;
+    font-weight: 800;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    color: var(--foreground);
+    letter-spacing: -0.03em;
+}
+
+.billingTitle span {
+    font-size: 3rem;
+    opacity: 0.2;
+    font-weight: 900;
+}
+
+.summaryContainer {
+    width: 100%;
+}
+
+.summaryCard {
+    background: var(--surface-secondary);
+    padding: 2.5rem;
+    border-radius: 1.5rem;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+@media (prefers-color-scheme: dark) {
+    .summaryCard {
+        background: rgba(255, 255, 255, 0.03);
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    }
+}
+
+.formContainer {
+    order: 2;
+}
+
+@media (min-width: 1024px) {
+    .summaryContainer {
+        order: 2;
+    }
+
+    .formContainer {
+        order: 1;
+    }
+}
+
+.summaryHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.summaryTitle {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0;
+    color: var(--foreground);
+}
+
+.editCartLink {
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.tableHeader {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--muted);
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.summaryItems {
+    margin-bottom: 2rem;
+}
+
+.summaryTableRow {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+    color: var(--foreground);
+}
+
+.productName {
+    font-weight: 500;
+}
+
+.textRight {
+    text-align: right;
+}
+
+.textCenter {
+    text-align: center;
+}
+
+.subtotalLine {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 2px solid var(--foreground);
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.totalRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 2rem;
+    font-weight: 800;
+    font-size: 2rem;
+    color: var(--foreground);
+}
+
+.formGroup {
+    margin-bottom: 2rem;
+}
+
+.label {
+    display: block;
+    margin-bottom: 0.75rem;
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--foreground);
+    letter-spacing: -0.01em;
+}
+
+.input {
+    width: 100%;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--border);
+    background: var(--background);
+    color: var(--foreground);
+    font-size: 1.1rem;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 0.75rem;
+}
+
+.input:hover {
+    border-color: var(--muted);
+}
+
+.input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.1);
+    background: var(--surface);
+}
+
+.row {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.col {
+    flex: 1;
+}
+
+.zipCol {
+    flex: 0 0 140px;
+}
+
+.submitButton {
+    width: 100%;
+    margin-top: 1rem;
+    padding: 1rem;
+    font-size: 1.1rem;
+}
+
+.zipInputWrapper {
+    position: relative;
+}
+
+.verifying {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 0.8rem;
+    color: var(--muted);
+    background: var(--surface);
+    padding-left: 0.5rem;
+}
+
+.inputError {
+    border-color: #ef4444;
+}
+
+.inputError:focus {
+    border-color: #ef4444;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.errorText {
+    color: #ef4444;
+    font-size: 0.85rem;
+    margin-top: 0.5rem;
+}
+
+.helperText {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-top: 0.5rem;
+}
